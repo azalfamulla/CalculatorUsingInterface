@@ -1,4 +1,4 @@
-
+//Implements addition.
 public class Add implements Operation {
 
     @Override
