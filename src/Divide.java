@@ -1,4 +1,4 @@
-
+//Implements division and prevents division by zero.
 public class Divide implements Operation {
 
     @Override
