@@ -1,4 +1,4 @@
-
+//Implements multiplication.
 public class Multiply implements Operation {
 
     @Override
