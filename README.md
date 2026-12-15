@@ -22,7 +22,7 @@ An `Operation` interface defines an abstract `apply(a, b)` method and a default 
 ## Project Structure
 
 ```text
-Calculator-Using-Interface/
+CalculatorUsingInterface/
 │
 ├── src/
 │   ├── Operation.java
@@ -33,7 +33,7 @@ Calculator-Using-Interface/
 │   └── Main.java
 │
 ├── report/
-│   └── Calculator_Interface_Default_Method_Report.pdf
+│   └── CalculatorUsingInterface.pdf
 │
 ├── README.md
 └── .gitignore
@@ -66,7 +66,7 @@ Calculator-Using-Interface/
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/azalfamulla/CalculatorUsingInterface
 ```
 
 ### 2. Open the Project Folder
