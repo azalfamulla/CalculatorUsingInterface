@@ -1,4 +1,4 @@
-
+//Implements Substraction.
 public class Substract implements Operation {
 
     @Override
