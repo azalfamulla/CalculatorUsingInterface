@@ -1,0 +1,40 @@
+Input (if any): Menu choice (1–5), followed by two numbers for choices 1–4.
+Example: choice = 1, first number = 20, second number = 10.
+
+Output :
+=====JAVA CALCULATOR =====
+1. Addition 2. Subtraction 3. Multiplication 4. Division 5. Exit
+Enter your choice: 1
+Enter first number: 20
+Enter second number: 10
+Performing operation: Add
+Result: 30.0
+
+Enter your choice: 2
+Enter first number: 20
+Enter second number: 10
+Performing operation: Subtract
+Result: 10.0
+
+Enter your choice: 3
+Enter first number: 20
+Enter second number: 10
+Performing operation: Multiply
+Result: 200.0
+
+Enter your choice: 4
+Enter first number: 20
+Enter second number: 10
+Performing operation: Divide
+Result: 2.0
+
+Enter your choice: 4
+Enter first number: 20
+Enter second number: 0
+Performing operation: Divide
+Error: Division by zero is not allowed!
+
+Enter your choice: 8
+Invalid menu choice!
+Enter your choice: 5
+Exiting Calculator. Goodbye!
